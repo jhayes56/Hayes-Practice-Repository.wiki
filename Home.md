@@ -19,6 +19,10 @@ This is sample text for Heading 1.
 
 ### Heading 3
 
+![Document Sample](
+
 #### Heading 4
 
 Welcome to the Hayes-Practice-Repository wiki!
+
+[Jon Hayes @ Github](mailto:jhayes188788+github@gmail.com)
