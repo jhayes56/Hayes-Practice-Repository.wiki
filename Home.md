@@ -19,7 +19,7 @@ This is sample text for Heading 1.
 
 ### Heading 3
 
-![Document Sample](
+![Document Sample](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Introduction%20to%20Google%20Drive.docx)
 
 #### Heading 4
 
