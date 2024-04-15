@@ -21,7 +21,7 @@ This is sample text for Heading 1.
 
 [Document Sample](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Introduction%20to%20Google%20Drive.docx)
 
-![tank]
+![tank](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/tank.jpg)
 
 #### Heading 4
 
