@@ -15,7 +15,11 @@ This is sample text for Heading 1.
 
 ## Table 2
 
-[[my internal link|Technical-Writing-Practice#heading-1]]
+[[Link to Heading 1|Technical-Writing-Practice#heading-1]]
+
+The Purpose of this is to to demonstrate how number or lists work in Markdown:
+- item 1
+- item 2
 
 | User | Password | Resource |
  --- | --- | ---
@@ -40,9 +44,8 @@ This is sample text for Heading 1.
 
 #### People Who Contributed To This Page!
 
-Welcome to the Hayes-Practice-Repository wiki!
-
 [Jon Hayes @ Github](mailto:jhayes188788+github@gmail.com)
 ---
 
 > _To be or not to be, that is the question._
+
