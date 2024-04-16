@@ -15,6 +15,8 @@ This is sample text for Heading 1.
 
 ## Table 2
 
+[[my internal link|heading-1]]
+
 | User | Password | Resource |
  --- | --- | ---
 | user1 | password1 |
@@ -41,3 +43,6 @@ This is sample text for Heading 1.
 Welcome to the Hayes-Practice-Repository wiki!
 
 [Jon Hayes @ Github](mailto:jhayes188788+github@gmail.com)
+---
+
+> _To be or not to be, that is the question._
