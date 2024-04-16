@@ -15,7 +15,7 @@ This is sample text for Heading 1.
 
 ## Table 2
 
-[[my internal link|heading-1]]
+[[my internal link|Technical-Writing-Practice#heading-1]]
 
 | User | Password | Resource |
  --- | --- | ---
