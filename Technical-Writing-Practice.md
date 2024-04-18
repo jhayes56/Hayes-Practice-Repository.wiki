@@ -49,3 +49,8 @@ The Purpose of this is to to demonstrate how number or lists work in Markdown:
 
 > _To be or not to be, that is the question._
 
+<p align="center">
+this is a sample centered text
+</p>
+
+
