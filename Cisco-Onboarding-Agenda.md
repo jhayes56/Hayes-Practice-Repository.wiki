@@ -4,14 +4,19 @@
 The purpose of this document is to provide instructions for Cisco onboarding and to inform you, the user, what to expect and how long the onboarding process might take. Onboarding includes initial account setup, training, and gaining access to Cisco protected resources.
 
 ## Table of Contents
-1. [Day 1](#day-1)  
+1. [Day One](#day-one)  
 [Cisco Duo Enrollment](#cisco-duo-security-enrollment)  
 [Webex](#webex-login)    
 [Laptop Setup](#laptop-setup)  
 A. [Mac Users](#mac-users)  
-B. [Windows Users](#windows-users)
+B. [Windows Users](#windows-users)  
+[Laptop Best Practices](#best-practices)  
+2. [Training](#training)  
+[Compliance Training](#compliance-training)  
+[Citizenship Validation](#citizenship-validation)  
+3. [Cisco Protected Resources](#cisco-protected-resources)  
 
-### Day 1
+### Day One
 
 Your Cisco project manager will provide you the following information via email prior to your start date:  
 1. Cisco Username (this will be your email alias)   
@@ -64,6 +69,8 @@ Logging into your Cisco Webex account is essential, as the system uses Bot accou
 
 **2. Sign into application using your Cisco credentials. Approve Duo notification on mobile device to complete login**.  
 
+**3. Contact your supervisor and request they assign you to the _GSO MAP Onboarding Team_ Webex Space**.
+
 #### Laptop Setup
 You will be given the option to use either a Mac or Windows laptop. Initial setup of the device varies slightly depending on the device you select. See instructions below.  
 
@@ -84,13 +91,69 @@ You will be given the option to use either a Mac or Windows laptop. Initial setu
 
 > _Note: After initial login, the Windows device will be provisioned for use, updates and 3rd party applications will be installed, and security measures will be enforced. This can take up to 24 hours to complete. Please leave the machine powered on and connected to the network during this time._   
 
->> _Note: Windows users will also receive messages from a Webex bot called _Windows Setup_ containing links to new hire and general instructions._  
+>> _Note: Windows users will also receive messages from a Webex bot called **Windows Setup** containing links to new hire and general instructions._  
 
 ![Windows Bot](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Webex%20Windows%20Bot%20cropped.png)  
+
+#### Best Practices
+
+It is necessary to use the AnyConnect VPN feature of your laptop's Cisco Secure Client software. The remaining links in this document will require an active AnyConnect VPN connection to access.  
+
+> _Note: The recommended VPN object to connect to is "RTP Duo - SSL"._  
+
+_**INSERT VIDEO**_  
+
+Windows users may find that several rounds of Windows and hardware updates are required even after initial setup has been completed. These updates will occur automatically but do require manual restarts. You will be prompted to restart the machine several times over the next 1 - 2 days.  
+
+### Training
+
+#### Compliance Training
+
+**1. Cisco requires you to complete annual security and privacy training through their [Learning & Development Portal](https://learn.cisco.com?courseId=COT00335504). You will need to authenticate your Cisco account and approve Duo authentication to access the resources in the portal**.  
+
+> _Note: a Webex bot called **Security Training Bot** will provide you reminders and weblinks to complete the training._  
+
+![Security Bot](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Security%20Bot%20CROPPED.png)  
+
+#### Citizenship Validation
+You will need to provide documentation to Cisco that you are a United States citizen and authorized to work. Documentation must one of the three following options:  
+1. Unites States Passport  
+2. Driver's License + Birth Certificate  
+3. Driver's License + Naturalization Documents  
+
+> _Note: Documents must be physically shown during the Webex call and must be valid and current._
+
+**1. Contact Cisco Onboarding team member Kelsey Delauter via Webex and request Citizenship Validation (known as CitVal). She will submit a case with Cisco's GTTS (Government Trust and Technology Services) team, and one of their team members will contact you via Webex**.  
+
+> _Note: The whole process should take less than 5 minutes of your time and will require a working webcam to validate your documents._  
+
+**2.  Complete CUI training courses**.  
+
+1. https://securityawareness.usalearning.gov/opsec/index.htm  
+
+> _**IMPORTANT**: when you complete the training course offered by usalearning.gov, you must **TAKE A SCREENSHOT** of the certificate of completion and send it to the GTTS team member handling your CitVal via Webex. The site **DOES NOT SAVE THESE RECORDS**, and you will have to retake the course if you fail to capture an image of the certificate._  
+
+2. https://learn.cisco.com/?courseId=COT00332230.  
+
+> _Note: Please take a screenshot of the **Score Report** upon completion of the course and send to the GTTS team member handling you CitVal via Webex._  
+
+### Cisco Protected Resources  
+Once the GTTS team member has confirmed you completed both training courses in the previous step, they will provide you instructions for resetting the password for your new govus.cisco.com Microsoft account. This includes a Token you will need to complete the account password reset.
+
+#### Govus.cisco.com Account Setup  
+1. Navigate to the following website to reset your new govus.cisco.com Microsoft account: https://gs-epwmgmt.cisco.com/passwordReset/requestReset.  
+2. Enter only your username (the same username as you cisco.com account; see [Day One Instructions](#day-one) for example), and choose "I have received a token already".  
 
 
 
   
+
+
+
+  
+
+
+
 
 
 
