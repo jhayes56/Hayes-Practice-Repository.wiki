@@ -15,6 +15,10 @@ B. [Windows Users](#windows-users)
 [Compliance Training](#compliance-training)  
 [Citizenship Validation](#citizenship-validation)  
 3. [Cisco Protected Resources](#cisco-protected-resources)  
+[Govus.cisco.com Account Setup](#govusciscocom-account-setup)  
+[Cisco Cloud PC](#cisco-cloud-pc)  
+[Cisco ID Badge](#cisco-id-badge)  
+4. [Version History](#version-history)
 
 ### Day One
 
@@ -31,31 +35,33 @@ Your Cisco project manager will provide you the following information via email 
 - Ensure screen lock is enabled on the device.
 - The device cannot be rooted/jailbroken.  
 
-**2. Navigate to [Cisco Sign-In](https://cloudsso.cisco.com/as/authorization.oauth2?response_type=code&code_challenge=AvAWbHUQDp5LVKqM8zJcLEYGfT107nQxCWkunaop2ZM&code_challenge_method=S256&client_id=wam_prod_ac&redirect_uri=https%3A%2F%2Fsoftware.cisco.com%2Fpa%2Foidc%2Fcb&state=eyJ6aXAiOiJERUYiLCJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiSDVWLXhrVExYWC1UNHhuNG5FTDdGYWNMZ3hzIiwic3VmZml4IjoiQnZKT1k1LjE3MTMyOTM1MzIifQ..tqm4sWYXccZ2Z1zye463aQ.Pn8QiClHTNWHPZOPFVMyg9rKpj5Xcht2qm0BIEZpuCFCyGIBopFcYX9pIANww_U7Nz168lnCQ4VDAsOjRz84T-2kUKLraGvPuIfysrDPX2KnEagMYUFbudIST_6ClKbdN13y_BsWmQJUl5pRbNMkHsbVNrg4v0AIaOS8pexj_X0.SDBQIhPixnio5dJuGh-42A&nonce=_QArhzow6AOEJbCMB14richPFi8tcZ0mXLaXIxTzqP8&acr_values=stdnomfa&scope=openid%20profile%20address%20email%20phone&vnd_pi_requested_resource=https%3A%2F%2Fsoftware.cisco.com%2Fsoftware%2Fcsws%2Fws%2Fplatform%2Flogin&vnd_pi_application_name=CAEAXprod-software)**.
+**2. Install Duo Mobile from the Play Store (Android OS) or App Stare (Apple OS)**. Be sure to allow Notifications when prompted after installing the app.
+
+**3. Navigate to [Cisco Sign-In](https://cloudsso.cisco.com/as/authorization.oauth2?response_type=code&code_challenge=AvAWbHUQDp5LVKqM8zJcLEYGfT107nQxCWkunaop2ZM&code_challenge_method=S256&client_id=wam_prod_ac&redirect_uri=https%3A%2F%2Fsoftware.cisco.com%2Fpa%2Foidc%2Fcb&state=eyJ6aXAiOiJERUYiLCJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiSDVWLXhrVExYWC1UNHhuNG5FTDdGYWNMZ3hzIiwic3VmZml4IjoiQnZKT1k1LjE3MTMyOTM1MzIifQ..tqm4sWYXccZ2Z1zye463aQ.Pn8QiClHTNWHPZOPFVMyg9rKpj5Xcht2qm0BIEZpuCFCyGIBopFcYX9pIANww_U7Nz168lnCQ4VDAsOjRz84T-2kUKLraGvPuIfysrDPX2KnEagMYUFbudIST_6ClKbdN13y_BsWmQJUl5pRbNMkHsbVNrg4v0AIaOS8pexj_X0.SDBQIhPixnio5dJuGh-42A&nonce=_QArhzow6AOEJbCMB14richPFi8tcZ0mXLaXIxTzqP8&acr_values=stdnomfa&scope=openid%20profile%20address%20email%20phone&vnd_pi_requested_resource=https%3A%2F%2Fsoftware.cisco.com%2Fsoftware%2Fcsws%2Fws%2Fplatform%2Flogin&vnd_pi_application_name=CAEAXprod-software)**.
 
 >_Note: Duo Enrollment is most easily completed from a Windows or MacOS device. <ins>Avoid completing these steps from the mobile device you intend to install Duo Mobile on</ins>._  
 
 ![Sign In Page](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Cisco%20Sign%20In%20Cropped.png)
 
-**3. Sign in using your Cisco email address and temporary password**.  
+**4. Sign in using your Cisco email address and temporary password**.  
 
 >_Note: Your email address is the combination of your Cisco username and Cisco Domain (i.e., If your username is jondoe, then your email address will be jondoe@cisco<area>.com)_  
 
-**4. Begin Cisco Duo Enrollment. Select _Get started_**.  
+**5. Begin Cisco Duo Enrollment. Select _Get started_**.  
 
 ![Duo Getting Started](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/duo%20security%20get%20started%20cropped.png)  
 
-**5. Enter and confirm phone number in the following format: +1 NNN NNN-NNNN**.  
+**6. Enter and confirm phone number in the following format: +1 NNN NNN-NNNN**.  
 
-**6. Open Cisco Duo Mobile on mobile device, scan QR Code presented in browser**.
+**7. Open Cisco Duo Mobile on mobile device, scan QR Code presented in browser**.
 
 ![Duo QR Code](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/duo%20qr%20code%20cropped.png)  
 
-**7. Approve test Duo notification on your mobile device using 4-digit code displayed in browser, then press _Continue_ when prompted**.  
+**8. Approve test Duo notification on your mobile device using 4-digit code displayed in browser, then press _Continue_ when prompted**.  
 
 ![Duo Device Added](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/duo%20device%20added%20cropped%20V1.png)  
 
-**8. Select _Skip for now_ when prompted to add a Security key**.  
+**9. Select _Skip for now_ when prompted to add a Security key**.  
 
 ![Bypass Security Key](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/security%20key%20cropped.png)  
 
@@ -87,11 +93,11 @@ You will be given the option to use either a Mac or Windows laptop. Initial setu
 ##### Windows Users
 **1. New employees who request a Windows device first have to authenticate their Cisco account using the following weblink: [windows-auth.cisco.com](windows-auth.cisco.com). Once authenticated, you will have 24 hours from the time of their initial authentication ([See Laptop Setup Above](#laptop-setup)) to login to their computer. If more than 24 hours elapses after initial login, you will have to revisit [windows-auth.cisco.com](windows-auth.cisco.com) and reauthenticate**.  
 
-**2. Power on device and login using Cisco credentials. Approve Duo notification on mobile device to complete login**.  
+**2. Power on device and login using Cisco credentials. Approve Duo notification on mobile device to complete login. After initial login, the Windows device will be provisioned for use, updates and 3rd party applications will be installed, and security measures will be enforced. This can take up to 24 hours to complete. Please leave the machine powered on and connected to the network during this time**.       
 
-> _Note: After initial login, the Windows device will be provisioned for use, updates and 3rd party applications will be installed, and security measures will be enforced. This can take up to 24 hours to complete. Please leave the machine powered on and connected to the network during this time._   
+>_Note: Windows users may find that several rounds of Windows and hardware updates are required even after initial setup has been completed. These updates will occur automatically but do require manual restarts. You will be prompted to restart the machine several times over the next 1 - 2 days._  
 
->> _Note: Windows users will also receive messages from a Webex bot called **Windows Setup** containing links to new hire and general instructions._  
+>> _Note: Windows users will also receive messages from a Webex bot called **Windows Setup** containing links to new hire and general instructions._     
 
 ![Windows Bot](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Webex%20Windows%20Bot%20cropped.png)  
 
@@ -101,11 +107,10 @@ It is necessary to use the AnyConnect VPN feature of your laptop's Cisco Secure 
 
 > _Note: The recommended VPN object to connect to is "RTP Duo - SSL"._  
 
-_**INSERT VIDEO**_  
+_**INSERT VIDEO**_   
 
-Windows users may find that several rounds of Windows and hardware updates are required even after initial setup has been completed. These updates will occur automatically but do require manual restarts. You will be prompted to restart the machine several times over the next 1 - 2 days.  
-
-### Training
+### Training  
+Cisco leverages internal and 3rd party resources to provide free end user training to better harden their systems again threats. This training is mandatory.
 
 #### Compliance Training
 
@@ -121,28 +126,77 @@ You will need to provide documentation to Cisco that you are a United States cit
 2. Driver's License + Birth Certificate  
 3. Driver's License + Naturalization Documents  
 
-> _Note: Documents must be physically shown during the Webex call and must be valid and current._
+> _Note: Documents must be physically shown during the Webex call and must be valid and current._  
 
 **1. Contact Cisco Onboarding team member Kelsey Delauter via Webex and request Citizenship Validation (known as CitVal). She will submit a case with Cisco's GTTS (Government Trust and Technology Services) team, and one of their team members will contact you via Webex**.  
 
-> _Note: The whole process should take less than 5 minutes of your time and will require a working webcam to validate your documents._  
+> _Note: The whole process should take less than 5 minutes of your time and will require a working webcam to validate your documents._    
 
 **2.  Complete CUI training courses**.  
 
 1. https://securityawareness.usalearning.gov/opsec/index.htm  
 
-> _**IMPORTANT**: when you complete the training course offered by usalearning.gov, you must **TAKE A SCREENSHOT** of the certificate of completion and send it to the GTTS team member handling your CitVal via Webex. The site **DOES NOT SAVE THESE RECORDS**, and you will have to retake the course if you fail to capture an image of the certificate._  
+> _**IMPORTANT**: when you complete the training course offered by usalearning.gov, you **MUST TAKE A SCREENSHOT** of the certificate of completion and send it to the GTTS team member handling your CitVal via Webex. The site **DOES NOT SAVE THESE RECORDS**, and you will have to retake the course if you fail to capture an image of the certificate._  
 
 2. https://learn.cisco.com/?courseId=COT00332230.  
 
 > _Note: Please take a screenshot of the **Score Report** upon completion of the course and send to the GTTS team member handling you CitVal via Webex._  
 
 ### Cisco Protected Resources  
-Once the GTTS team member has confirmed you completed both training courses in the previous step, they will provide you instructions for resetting the password for your new govus.cisco.com Microsoft account. This includes a Token you will need to complete the account password reset.
+Once the GTTS team member has confirmed you completed both training courses in the previous step, they will provide you instructions for resetting the password for your new govus.cisco.com Microsoft account. This includes a Token you will need in order to complete the account password reset.
 
 #### Govus.cisco.com Account Setup  
-1. Navigate to the following website to reset your new govus.cisco.com Microsoft account: https://gs-epwmgmt.cisco.com/passwordReset/requestReset.  
-2. Enter only your username (the same username as you cisco.com account; see [Day One Instructions](#day-one) for example), and choose "I have received a token already".  
+**1. Navigate to the following website to reset your new govus.cisco.com Microsoft account: https://gs-epwmgmt.cisco.com/passwordReset/requestReset. Enter only your username (the same username as you cisco.com account; see [Day One Instructions](#day-one) for example)**. 
+![Govus Pwreset Homepage](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/govus%20pw%20reset%20homepage%20cropped.png)  
+
+**2. When prompted, choose "I've Received My Token"**.  
+![Token Prompt](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Token%20cropped%20V1.png)  
+
+**3. Enter the Token provided by the GTTS team member handling your CitVal, then type and confirm a new password for you govus.ciscso.com account. Select and provide answers to your account security questions**.  
+
+> _Note: The password to your Govus.cisco.com account cannot be the same as your Cisco.com account. The answers to your govus.cisco.com account security questions are case sensitive._    
+
+**4. After password reset is complete, you will be prompted to login to the account and setup Cisco Duo Security. Follow the steps referenced in the [Cisco Duo Enrollment](#cisco-duo-security-enrollment) section above to complete enrollment and test**.  
+
+**Govus.cisco.com account setup is complete**.  
+
+#### Cisco Cloud PC
+All users are granted the use of a Cloud PC in their govus.cisco.com Microsoft account. The GTTS team member handling your CitVal will also assist you in configuring your PC access. Instructions for setting up the Cloud PC can be found here: https://cisco.sharepoint.com/sites/AzureGovernment/SitePages/Gov%20Cloud%20PC%20New%20User%20Onboarding%20Guide.aspx.  
+
+>_Note: It takes between 1-4 hours from the time you are assigned a Cloud PC until it is accessible through your govus.cisco.com Microsoft account._  
+
+#### Cisco ID Badge  
+Cisco employees and contingent workers can request a badge that provides general access globally to all Cisco offices.  
+
+**1. Navigate to https://cisco.service-now.com/helpzone?id=sc_cat_item&sys_id=94dfa9801bb7c9509e324197b04bcbbe to complete the Badge Request. The following fields are required:**  
+![Request Form](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/Request%20Form%20Cropped%20Agnostic%20Filled%20V3.png)  
+
+>_Note: Please read the photo formatting rules carefully, as an improperly formatted photo will lead to your request being rejected and having to be re-submitted._  
+>_Note: If your place of residence is not near Herndon, VA, then you will need to contact your supervisor or Cisco PM and request the appropriate pickup location._    
+
+**2. Select _Request_ on the form when completed**.  
+
+You can track the status of the request in your **Cisco HelpZone** account by navigating to https://cisco.service-now.com/helpzone?sysparm_stack=no and selecting _My Cases_ at the top of the page. An email from _noreply@cisco<area>.com_ will be delivered to your Cisco.com mailbox when the badge is ready for pickup.
+
+### Version History  
+
+| Version | Date | Author | Notes |
+---|---|---|---
+| 1.0 | 2024.04.19 | J. Hayes | Initial Creation |
+| 1.1 | 2024.04.22 | J. Hayes | Added Training and Cisco Protected Resources sections. |
+| 1.2 | 2024.04.22 | J. Hayes | Added Header, Footer, Cisco ID Badge, Version History sections. |  
+
+  
+
+
+
+  
+
+
+
+
+
+
 
 
 
