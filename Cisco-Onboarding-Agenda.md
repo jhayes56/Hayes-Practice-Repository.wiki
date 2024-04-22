@@ -103,11 +103,13 @@ You will be given the option to use either a Mac or Windows laptop. Initial setu
 
 #### Best Practices
 
-It is necessary to use the AnyConnect VPN feature of your laptop's Cisco Secure Client software. The remaining links in this document will require an active AnyConnect VPN connection to access.  
+**1. AnyConnect VPN: It is necessary to use the AnyConnect VPN feature of your laptop's Cisco Secure Client software. The remaining links in this document will require an active AnyConnect VPN connection to access**.  
 
 > _Note: The recommended VPN object to connect to is "RTP Duo - SSL"._  
 
-_**INSERT VIDEO**_   
+_**INSERT VIDEO**_  
+
+**2. Cisco Password Reset: Shortly after your Day One onboarding, you will receive an email from _passwordmanager@cisco<area>.com_ containing instructions for resetting your password. Use the following link to complete the reset - https://pwreset.cisco.com/**.  
 
 ### Training  
 Cisco leverages internal and 3rd party resources to provide free end user training to better harden their systems again threats. This training is mandatory.
