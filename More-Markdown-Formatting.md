@@ -1,3 +1,6 @@
+---
+This is a test about hidden text on a git page.  
+---  
 
 | **Color** | **Meaning** |
 --- | ---
@@ -23,5 +26,9 @@ Therefore, the universe has a cause.
 
 | ![Tank.jpg](https://github.com/jhayes56/Hayes-Practice-Repository/blob/main/tank.jpg) | 
 |:---:| 
-| *A tank against a blood ret sunset.* |
+| *A tank against a blood ret sunset.* |  
+
+    gpupdate /force  
+    ipconfig /release && ipconfig /renew  
+
 
