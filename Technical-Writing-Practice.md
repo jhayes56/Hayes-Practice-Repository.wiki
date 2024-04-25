@@ -18,7 +18,7 @@ This is sample text for Heading 1.
 [[Link to Heading 1|Technical-Writing-Practice#heading-1]]
 
 The Purpose of this is to to demonstrate how number or lists work in Markdown:
-- item 1
+- item 1  
 - item 2
 
 | User | Password | Resource |
