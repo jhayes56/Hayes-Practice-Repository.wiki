@@ -31,4 +31,7 @@ Therefore, the universe has a cause.
     gpupdate /force  
     ipconfig /release && ipconfig /renew  
 
+## Variables: %PROGRAMNAME%_config  
+
+
 
